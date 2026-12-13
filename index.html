@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <!--
+      user-scalable is deliberately left alone: pinch-zoom is how you read a
+      crowded corner of a map on a phone, and the quiz has no gesture of its
+      own to protect.
+    -->
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="description" content="Map quizzes that actually stick. Study the places, then test yourself." />
+    <meta name="theme-color" content="#f7f2e7" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#14181d" media="(prefers-color-scheme: dark)" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="Study" />
+    <link rel="manifest" href="/char-study/manifest.webmanifest" />
+    <link rel="icon" href="/char-study/icon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/char-study/icon-180.png" />
+    <title>Study: Map Quiz</title>
+    <script type="module" crossorigin src="/char-study/assets/index-ClyCGLPv.js"></script>
+    <link rel="stylesheet" crossorigin href="/char-study/assets/index-BM9vZQ-O.css">
+  </head>
+  <body>
+    <div id="app"></div>
+    <script>
+      if ('serviceWorker' in navigator) {
+        window.addEventListener('load', function () {
+          navigator.serviceWorker.register('./sw.js', { scope: './' }).catch(function () {});
+        });
+      }
+    </script>
+  </body>
+</html>
